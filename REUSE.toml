@@ -1,0 +1,16 @@
+version = 1
+
+[[annotations]]
+path = [
+  ".ci/**",
+  ".forgejo/**",
+  ".gitignore",
+  "LICENSE.md",
+  "README.md",
+  "SECURITY.md",
+  "REUSE.toml",
+  "telegram.py",
+  "tests/**",
+]
+SPDX-FileCopyrightText = "2026 Julian Y. Richard Corbet"
+SPDX-License-Identifier = "LGPL-3.0-only WITH LGPL-3.0-linking-exception"

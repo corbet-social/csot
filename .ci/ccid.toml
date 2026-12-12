@@ -1,0 +1,20 @@
+schema = 1
+project = "csot"
+
+[checks.syntax]
+kind = "commands"
+commands = [["python3", "-I", "-m", "py_compile", "telegram.py"]]
+
+[checks.tests]
+kind = "commands"
+commands = [["python3", "-I", "-m", "unittest", "discover", "-s", "tests"]]
+
+[render]
+render_schema = 3
+
+[jobs.verify]
+scheduler = "forgejo"
+runs_on = "linux"
+checks = ["syntax", "tests"]
+workflow = "ci"
+command = ["ccid:run-declared-checks"]
