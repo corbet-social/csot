@@ -69,6 +69,10 @@ It never writes them anywhere, so the caller stores them.
 
 Run it as `./telegram.py --help` (needs `uv`).
 
+## Build, release and deployment
+
+There is nothing to build: `telegram.py` is one script with its dependency declared inline, and `uv` fetches it on the first run. No release is published yet (the version is the commit of the script); until the Rust port exists, a deployment takes the script from a tagged commit, pinned by that commit's hash, and supplies the settings above from its own secret store. The changes are listed in [CHANGELOG.md](CHANGELOG.md).
+
 ## Rules the tool keeps
 
 - It never retries against @BotFather: its rate limit grows with every attempt. The tool tries
