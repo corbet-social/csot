@@ -3,6 +3,7 @@ project = "csot"
 
 [checks.syntax]
 kind = "commands"
+cache_pure = true
 commands = [["python3", "-I", "-m", "py_compile", "telegram.py"]]
 cache_tools = [["python3", "--version"]]
 
