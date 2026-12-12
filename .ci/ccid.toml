@@ -4,10 +4,12 @@ project = "csot"
 [checks.syntax]
 kind = "commands"
 commands = [["python3", "-I", "-m", "py_compile", "telegram.py"]]
+cache_tools = [["python3", "--version"]]
 
 [checks.tests]
 kind = "commands"
 commands = [["python3", "-I", "-m", "unittest", "discover", "-s", "tests"]]
+cache_tools = [["python3", "--version"]]
 
 [render]
 render_schema = 3
